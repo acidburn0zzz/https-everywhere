@@ -19,11 +19,11 @@
   },
   "homepage": "https://github.com/EFForg/HTTPS-Everywhere#readme",
   "devDependencies": {
-    "eslint": "^5.16.0",
-    "nyc": "^13.3.0",
+    "eslint": "^10.8.0",
+    "nyc": "^18.0.0",
     "perjury": "^1.1.1",
     "sinon": "^5.0.7",
-    "smee-client": "^1.1.0"
+    "smee-client": "^1.2.5"
   },
   "engines": {
     "node": ">= 7.7.0",
@@ -32,8 +32,8 @@
   "dependencies": {
     "domain-from-partial-url": "^1.0.0",
     "html-entities": "^1.2.1",
-    "lodash": "^4.17.13",
-    "probot": "^6.1.0",
+    "lodash": "^4.18.1",
+    "probot": "^14.3.2",
     "remark": "^9.0.0",
     "request": "^2.83.0",
     "strip-markdown": "^3.0.1",
